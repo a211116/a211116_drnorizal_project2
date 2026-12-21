@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "416189238917",
+    "project_id": "letslearn-c3217",
+    "storage_bucket": "letslearn-c3217.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:416189238917:android:c5aea1eaf93167c492e3ec",
+        "android_client_info": {
+          "package_name": "com.example.a211116_drnorizal_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDotM4isql31CcPWTZ416d2_9c64so1ib0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
