@@ -1,0 +1,1 @@
+document.querySelectorAll('.todo').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();alert('Replace this placeholder with your real YouTube or folder URL before publishing.')}));

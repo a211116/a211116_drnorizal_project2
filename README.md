@@ -1,40 +1,42 @@
-# Let's Learn – SDG 4: Quality Education
+# Student e-Portfolio — a211116
 
-## Project Overview
-Let's Learn is an Android application developed to support students in managing their academic activities and improving their learning experience.
+This website includes the student profile, Lab 1–5 sections, Project 1 and Project 2 sections, reflections, skills, and resources.
 
-The application focuses on SDG 4: Quality Education by providing tools that help students organize assignments, plan study schedules, monitor academic progress, and access learning resources.
+## Included submission downloads
+- `submissions/Lab-01-Submission.zip`
+- `submissions/Lab-02-Submission.zip`
+- `submissions/Lab-03-Submission.zip`
+- `submissions/Lab-04-Submission.zip`
+- `submissions/Lab-05-Submission.zip`
+- `submissions/Project-1-Lets-Learn.zip`
+- `submissions/Project-2-Lets-Learn.zip`
 
-## Features
-- **Home Dashboard:** Displays an overview of academic activities.
-- **Assignment Management:** Add, view, complete, and delete assignments.
-- **Study Planner:** Organize study activities.
-- **Progress Summary:** Monitor assignment completion progress.
-- **Learning Resources:** Access learning materials.
-- **Scan Materials:** Scan materials using the device camera.
-- **Room Database:** Store assignment data locally.
-- **Firebase Integration:** Synchronize assignment data with Firebase Firestore.
+The ZIP files contain the source project files. Android Studio generated folders (`.gradle`, `.idea`, `build`, `.kotlin`) and machine-specific `local.properties` have been excluded.
 
-## Technologies Used
-- Android Studio
-- Kotlin
-- Jetpack Compose
-- Room Database
-- Firebase Firestore
-- Google ML Kit Barcode Scanning
+## Publish with GitHub Pages
+1. Create or open the repository `a211116.github.io` under GitHub account `a211116`.
+2. Upload the contents of this folder to the repository root (not the outer ZIP).
+3. Open **Settings → Pages**.
+4. Select **Deploy from a branch**, choose `main` and `/ (root)`, then Save.
+5. After deployment, visit `https://a211116.github.io`.
 
-## Installation
-1. Clone or download this repository.
-2. Open the project using Android Studio.
-3. Allow Gradle to sync.
-4. Configure Firebase using your own `google-services.json` file if required.
-5. Run the application using an Android emulator or physical Android device.
+## Still required before final submission
+- Add lecturer/instructor name.
+- Add the actual VSR/demo video URLs.
+- Verify each lab title/description against the lecturer's brief.
+- Add any required screenshots if the rubric explicitly requires visual evidence; downloadable source ZIPs do not automatically replace screenshot evidence.
+- Add Project 1 and Project 2 video links and any required report/document links.
 
-## Project Information
-- **Application Name:** Let's Learn
-- **SDG:** SDG 4 – Quality Education
-- **Platform:** Android
-- **Language:** Kotlin
 
-## Developer
-a211116
+## Video demonstrations
+- Lab 1: https://youtu.be/nSlecnM0Ddk
+- Lab 2: https://youtu.be/Vyp6z0HmzyU
+- Lab 3: https://youtu.be/D-RzDAfNEjs
+- Lab 4: https://youtu.be/bc5mTOOBabo
+- Lab 5: https://youtube.com/shorts/w_gDfjjDsPs
+- Project 1: https://youtube.com/shorts/59HXwjz6qms
+- Project 2: https://youtu.be/hrZt-xNUVOY
+
+Instructor: Dr Norizal.
+
+Screenshots were omitted as requested.
